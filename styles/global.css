@@ -1,0 +1,90 @@
+/* --- DESIGN TOKENS --- */
+:root {
+  /* Tipografías */
+  --font-heading: "Archivo Black", sans-serif;
+  --font-body: "Open Sans", sans-serif;
+
+  /* Pesos tipográficos */
+  --weight-regular: 400;
+  --weight-semi-bold: 600;
+  --weight-bold: 700;
+
+  /* Tamaños tipográficos */
+  --size-title-desktop: 72px;
+  --size-title-tablet: 58px;
+  --size-title-mobile: 36px;
+  --size-heading: 40px;
+  --size-heading-small: 28px;
+  --size-subheading: 24px;
+  --size-subheading-small: 20px;
+  --size-text: 18px;
+  --size-text-small: 16px;
+
+  /* Paleta de colores */
+  --color-bg: #111;
+  --color-text-primary: #fff;
+  --color-text-secondary: #ffffff80;
+  --color-text-tertiary: #ffffff99;
+  --color-accent: #a56dff;
+
+  /* Espaciados y contenedores */
+  --container-max-width: 1440px;
+  --page-padding-desktop: 0 120px;
+  --page-padding-tablet: 0 40px;
+  --page-padding-mobile: 0 20px;
+
+  /* Efectos de hover */
+  --hover-opacity: 0.5;
+}
+
+/* --- RESET Y ESTILOS BASE --- */
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--weight-regular);
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+  /* Propiedades para suavizar los bordes de tipografías en navegadores de Safari y Firefox */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2 {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-regular);
+  line-height: 1.15;
+  margin-top: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: var(--page-padding-desktop);
+}
+
+@media (max-width: 1023px) {
+  .container {
+    padding: var(--page-padding-tablet);
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding: var(--page-padding-mobile);
+  }
+}
