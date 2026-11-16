@@ -1,4 +1,4 @@
-/* DESIGN TOKENS */
+/* --- DESIGN TOKENS --- */
 :root {
   /* Tipografías */
   --font-heading: "Archivo Black", sans-serif;
@@ -9,6 +9,17 @@
   --weight-semi-bold: 600;
   --weight-bold: 700;
 
+  /* Tamaños tipográficos */
+  --size-title-desktop: 72px;
+  --size-title-tablet: 58px;
+  --size-title-mobile: 36px;
+  --size-heading: 40px;
+  --size-heading-small: 28px;
+  --size-subheading: 24px;
+  --size-subheading-small: 20px;
+  --size-text: 18px;
+  --size-text-small: 16px;
+
   /* Paleta de colores */
   --color-bg: #111;
   --color-text-primary: #fff;
@@ -17,13 +28,16 @@
   --color-accent: #a56dff;
 
   /* Espaciados y contenedores */
-  --container-max: 1440px;
-  --page-desktop-padding: 0 120px;
-  --page-tablet-padding: 0 40px;
-  --page-mobile-padding: 0 20px;
+  --container-max-width: 1440px;
+  --page-padding-desktop: 0 120px;
+  --page-padding-tablet: 0 40px;
+  --page-padding-mobile: 0 20px;
+
+  /* Efectos de hover */
+  --hover-opacity: 0.5;
 }
 
-/* RESET Y ESTILOS BASE */
+/* --- RESET Y ESTILOS BASE --- */
 *,
 *::after,
 *::before {
