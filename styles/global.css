@@ -66,5 +66,25 @@ h2 {
 
 img {
   max-width: 100%;
+  height: auto;
   display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: var(--page-padding-desktop);
+}
+
+@media (max-width: 1023px) {
+  .container {
+    padding: var(--page-padding-tablet);
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding: var(--page-padding-mobile);
+  }
 }
