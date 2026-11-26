@@ -70,7 +70,7 @@ img {
   display: block;
 }
 
-.container {
+.page-container {
   width: 100%;
   max-width: var(--container-max-width);
   margin: 0 auto;
@@ -78,13 +78,13 @@ img {
 }
 
 @media (max-width: 1023px) {
-  .container {
+  .page-container {
     padding: var(--page-padding-tablet);
   }
 }
 
 @media (max-width: 767px) {
-  .container {
+  .page-container {
     padding: var(--page-padding-mobile);
   }
 }
