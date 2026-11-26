@@ -51,17 +51,17 @@ body {
   background-color: var(--color-bg);
   color: var(--color-text-primary);
   line-height: 1.6;
+  min-width: 320px;
   /* Propiedades para suavizar los bordes de tipografías en navegadores de Safari y Firefox */
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 h1,
-h2 {
-  font-family: var(--font-heading);
-  font-weight: var(--weight-regular);
-  line-height: 1.15;
-  margin-top: 0;
+h2,
+h3,
+p {
+  margin: 0;
 }
 
 img {
