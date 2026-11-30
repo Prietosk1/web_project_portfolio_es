@@ -90,6 +90,15 @@ img {
   gap: 100px;
 }
 
+.section-title {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-regular);
+  font-size: var(--size-heading);
+  line-height: var(--height-heading);
+  color: var(--color-text-primary);
+  margin-bottom: 50px;
+}
+
 @media (max-width: 1023px) {
   .page-container {
     padding: var(--page-padding-tablet);
