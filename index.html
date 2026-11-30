@@ -62,13 +62,15 @@
             </ul>
           </div>
 
-          <img
-            class="hero__image"
-            src="./images/profile-photo.webp"
-            width="909"
-            height="690"
-            alt="Retrato de Juan David Prieto Velasquez, Fullstack developer"
-          />
+          <div class="hero__image-wrapper">
+            <img
+              class="hero__image"
+              src="./images/profile-photo.webp"
+              width="909"
+              height="690"
+              alt="Retrato de Juan David Prieto Velasquez, Fullstack developer"
+            />
+          </div>
         </section>
 
         <section class="skills">
@@ -167,17 +169,85 @@
                 </p>
                 <ul class="project-card__links-list">
                   <li class="project-card__links-item">
-                    <a href="#" class="project-card__link">
-                      <img
-                        src="./images/icon-link-demo.svg"
-                        alt="Icono de link demo"
+                    <a
+                      href="#"
+                      class="project-card__link project-card__link_demo"
+                    >
+                      <span
                         class="project-card__link-icon"
-                      />
+                        aria-hidden="true"
+                      ></span>
                       <span>Demo en vivo</span>
                     </a>
                   </li>
                   <li class="project-card__links-item">
-                    <a href="#" class="project-card__link">
+                    <a
+                      href="#"
+                      class="project-card__link project-card__link_github"
+                    >
+                      <img
+                        src="./images/icon-github-semitransparent.svg"
+                        alt="Icono semitransparente de Github"
+                        class="project-card__link-icon"
+                      />
+                      <span>Github</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="projects__card project-card">
+              <div class="project-card__wrapper">
+                <img
+                  src="./images/project-placeholder.webp"
+                  alt="Portada de Pagina web como Placeholder"
+                  class="project-card__image"
+                  width="590"
+                  height="330"
+                />
+
+                <ul class="project-card__tech-list">
+                  <li class="project-card__tech-item">
+                    <img
+                      src="./images/icon-javascript.svg"
+                      alt="Icono de JavaScript"
+                      class="project-card__tech-icon"
+                    />
+                  </li>
+                  <li class="project-card__tech-item">
+                    <img
+                      src="./images/icon-react.svg"
+                      alt="Icono de React"
+                      class="project-card__tech-icon"
+                    />
+                  </li>
+                </ul>
+              </div>
+
+              <div class="project-card__content">
+                <h3 class="project-card__title">Mi proyecto</h3>
+                <p class="project-card__description">
+                  Descripción del proyecto
+                </p>
+                <ul class="project-card__links-list">
+                  <li class="project-card__links-item">
+                    <a
+                      href="#"
+                      class="project-card__link project-card__link_demo"
+                    >
+                      <span
+                        class="project-card__link-icon"
+                        aria-hidden="true"
+                      ></span>
+                      <span>Demo en vivo</span>
+                    </a>
+                  </li>
+                  <li class="project-card__links-item">
+                    <a
+                      href="#"
+                      class="project-card__link project-card__link_github"
+                    >
                       <img
                         src="./images/icon-github-semitransparent.svg"
                         alt="Icono semitransparente de Github"
