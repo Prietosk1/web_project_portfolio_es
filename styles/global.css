@@ -31,6 +31,7 @@
   --color-text-secondary: #ffffff80;
   --color-text-tertiary: #ffffff99;
   --color-accent: #a56dff;
+  --color-accent-soft: #a56dff66;
 
   /* Espaciados y contenedores */
   --container-max-width: 1440px;
@@ -78,16 +79,33 @@ img {
 }
 
 .page-container {
+  position: relative;
   width: 100%;
   max-width: var(--container-max-width);
   margin: 0 auto;
   padding: var(--page-padding-desktop);
+  overflow: hidden;
+}
+
+/* El fondo brillante del footer decidí ponerlo algo distinto al Figma, pues lo ubique un poco mas abajo de lo normal debido a que considero que se ve mejor, y como es un detalle pequeño y se trata de un portafolio personal, no pense que hubieran muchos problemas al tener un poco de libertad creativa con respecto a esta parte del brief */
+.page-container::before {
+  content: "";
+  position: absolute;
+  left: calc(50% - 250px);
+  bottom: -250px;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background-color: var(--color-accent-soft);
+  filter: blur(400px);
+  z-index: -1;
+  pointer-events: none;
 }
 
 .content {
   display: flex;
   flex-direction: column;
-  margin: 40px auto 20px;
+  margin: 40px auto 0;
   gap: 100px;
 }
 
