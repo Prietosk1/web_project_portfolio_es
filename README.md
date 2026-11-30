@@ -24,7 +24,8 @@ Mientras que si hablamos de técnicas y otros recursos de terceros (extensiones,
 - **Arquitectura de carpetas por tipo de archivo:** se organizaron las carpetas con el fin de agrupar archivos similares del proyecto para que sea mas fácil de encontrarlos y el proyecto sea mantenible y escalable.
 - **Preload de fuentes:** para que la pagina sea rápida pero se vea bien en un principio, se utilizo la técnica de pre-cargar las fuentes que aparecen primero en pantalla para mejorar la experiencia de un usuario.
 - **Responsive design:** se diseño la pagina pensando en todo tipo de usuarios, desde los dispositivos mobiles mas pequeños del mercado, hasta las pantallas mas gigantes. En cualquier resolución la pagina y su contenido se ve bien y sin recortes.
-- **Guthub Pages:** es un servicio web que me permitió subir esta pagina a producción, es decir, que puedas encontrarlo en la web.
+- **Github Pages:** es un servicio web que me permitió subir esta pagina a producción, es decir, que puedas encontrarlo en la web.
+- **Favicons multiplataforma:** cree mi propio favicon y lo importe al proyecto para que sea multiplataforma con la ayuda de site.webmanifest, un archivo en formato json con información de mis favicons para dispositivos mobiles. Esto permite que si quiero importar mi sitio web como aplicación en mi android o iOS, saldrá como una app nativa. La razón por la que todos los archivos de imágenes están en la raíz y no en /images es por temas de convención web y facilidad para que bots y el navegador los reconozcan fácilmente.
 
 ## Perfecto, entonces ¿Como puedo entrar a tu portafolio?
 
