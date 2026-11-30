@@ -1,6 +1,8 @@
 .skills__list {
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 50px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -10,4 +12,27 @@
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+@media (max-width: 1023px) {
+  .skills__title {
+    margin: 0 0 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  .skills__title {
+    margin: 0 0 30px;
+  }
+
+  .skills__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30px, 1fr));
+    row-gap: 30px;
+  }
+
+  .skills__icon {
+    width: 30px;
+    height: 30px;
+  }
 }
