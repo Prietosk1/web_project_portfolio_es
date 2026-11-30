@@ -20,6 +20,10 @@
   --size-text: 18px;
   --size-text-small: 16px;
 
+  /* Altura de linea */
+  --height-heading: 1.1;
+  --height-body: 1.4;
+
   /* Paleta de colores */
   --color-bg: #111;
   --color-text-primary: #fff;
@@ -45,12 +49,14 @@
 }
 
 body {
+  overflow-x: hidden;
   margin: 0;
   font-family: var(--font-body);
   font-weight: var(--weight-regular);
-  background-color: var(--color-bg);
+  font-size: var(--size-text);
+  line-height: var(--height-body);
   color: var(--color-text-primary);
-  line-height: 1.6;
+  background-color: var(--color-bg);
   min-width: 320px;
   /* Propiedades para suavizar los bordes de tipografías en navegadores de Safari y Firefox */
   -webkit-font-smoothing: antialiased;
@@ -75,6 +81,13 @@ img {
   max-width: var(--container-max-width);
   margin: 0 auto;
   padding: var(--page-padding-desktop);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  margin: 40px auto 20px;
+  gap: 100px;
 }
 
 @media (max-width: 1023px) {
