@@ -25,7 +25,8 @@
   --height-body: 1.4;
 
   /* Paleta de colores */
-  --color-bg: #111;
+  --color-bg-primary: #111;
+  --color-bg-secondary: #1c1c1c;
   --color-text-primary: #fff;
   --color-text-secondary: #ffffff80;
   --color-text-tertiary: #ffffff99;
@@ -56,7 +57,7 @@ body {
   font-size: var(--size-text);
   line-height: var(--height-body);
   color: var(--color-text-primary);
-  background-color: var(--color-bg);
+  background-color: var(--color-bg-primary);
   min-width: 320px;
   /* Propiedades para suavizar los bordes de tipografías en navegadores de Safari y Firefox */
   -webkit-font-smoothing: antialiased;
