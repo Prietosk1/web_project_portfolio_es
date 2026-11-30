@@ -42,3 +42,28 @@
 .footer__social-link:hover {
   opacity: var(--hover-opacity);
 }
+
+.footer__social-icon {
+  width: 24px;
+  height: 24px;
+}
+
+@media (max-width: 1023px) {
+  .footer {
+    margin: 80px 0 100px;
+  }
+}
+
+@media (max-width: 767px) {
+  .footer {
+    margin: 60px 0 100px;
+  }
+
+  .footer__email {
+    font-size: var(--size-text);
+  }
+
+  .footer__socials {
+    gap: 40px;
+  }
+}
