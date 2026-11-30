@@ -115,17 +115,34 @@ img {
   font-size: var(--size-heading);
   line-height: var(--height-heading);
   color: var(--color-text-primary);
-  margin-bottom: 50px;
+  margin: 0 0 50px;
 }
 
 @media (max-width: 1023px) {
   .page-container {
     padding: var(--page-padding-tablet);
   }
+
+  .content {
+    gap: 80px;
+  }
+
+  .section-title {
+    margin: 0 0 30px;
+  }
 }
 
 @media (max-width: 767px) {
   .page-container {
     padding: var(--page-padding-mobile);
+  }
+
+  .content {
+    gap: 60px;
+    margin: 20px auto 0;
+  }
+
+  .section-title {
+    font-size: var(--size-heading-small);
   }
 }
