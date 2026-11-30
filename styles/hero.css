@@ -132,17 +132,15 @@
     font-size: var(--size-title-mobile);
   }
 
-  .hero__subtitle {
-    font-size: var(--size-text-small);
-  }
-
   .hero__description {
-    font-size: var(--size-text-small);
     margin: 0 0 30px;
   }
 
   .hero__links-list {
     flex-direction: column;
     gap: 25px;
+  }
+  .hero__link {
+    font-size: var(--size-text);
   }
 }

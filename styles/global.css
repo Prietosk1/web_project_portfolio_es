@@ -133,6 +133,10 @@ img {
 }
 
 @media (max-width: 767px) {
+  body {
+    font-size: var(--size-text-small);
+  }
+
   .page-container {
     padding: var(--page-padding-mobile);
   }
